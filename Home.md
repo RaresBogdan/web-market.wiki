@@ -34,3 +34,5 @@ This project is a web application developed using Flask, a micro web framework f
 - **Item Selling**: Users can also sell their owned items by placing them in the shopping cart for sale.
 
 Feel free to explore the code and customize it according to your needs.
+
+
