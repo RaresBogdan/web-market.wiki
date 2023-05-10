@@ -1,7 +1,5 @@
-Welcome to the web_market wiki!
-
-
 # web-market
+Welcome to the web_market wiki!
 
 This project is a web application developed using Flask, a micro web framework for Python. It leverages various technologies and concepts to create a dynamic and interactive user experience. Here are some of the key features and technologies used in this project:
 
