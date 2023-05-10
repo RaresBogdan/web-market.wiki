@@ -35,4 +35,4 @@ Welcome to Your Project Name! This project is a web application developed using 
 
 - **Item Selling**: Users can also sell their owned items by placing them in the shopping cart for sale.
 
-Feel free to explore the code and customize it according to your needs. Happy coding!
+Feel free to explore the code and customize it according to your needs.
